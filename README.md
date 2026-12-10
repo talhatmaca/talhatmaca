@@ -1,6 +1,6 @@
 ### Merhaba, ben [Talha ATMACA] 👋
 
-[Bartın Üniversitesi] yazılım ve teknoloji alanında kendini geliştiren bir öğrenciyim. Karmaşık problemleri sade, işlevsel ve sürdürülebilir çözümlere dönüştürmeyi seviyorum.
+Bartın Üniversitesi yazılım ve teknoloji alanında kendini geliştiren bir öğrenciyim. Karmaşık problemleri sade, işlevsel ve sürdürülebilir çözümlere dönüştürmeyi seviyorum.
 
 - 🔭 Şu sıralar **Python** üzerinde çalışıyorum.
 - 🌱 Şu an **yeni öğrendiğin dil, framework veya konu** üzerine yoğunlaşıyorum.

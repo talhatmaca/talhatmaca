@@ -4,7 +4,7 @@ Bartın Üniversitesi yazılım ve teknoloji alanında kendini geliştiren bir �
 
 - 🔭 Şu sıralar **Python** üzerinde çalışıyorum.
 - 🌱 Şu an **yeni öğrendiğin dil, framework veya konu** üzerine yoğunlaşıyorum.
-- 💡 İlgi alanlarım: ** yapay zeka,veri tabanı **.
+- 💡 İlgi alanlarım: **yapay zeka,veri tabanı**.
 - 📫 Bana ulaşmak için: **talhatmaca025@gmail.com** 
 ---
 

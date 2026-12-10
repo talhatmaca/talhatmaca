@@ -1,4 +1,4 @@
-### Merhaba, ben [Talha ATMACA] 👋
+### Merhaba, ben Talha ATMACA 👋
 
 Bartın Üniversitesi yazılım ve teknoloji alanında kendini geliştiren bir öğrenciyim. Karmaşık problemleri sade, işlevsel ve sürdürülebilir çözümlere dönüştürmeyi seviyorum.
 

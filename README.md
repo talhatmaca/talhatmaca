@@ -1,15 +1,15 @@
 ### Merhaba, ben [Talha ATMACA] 👋
 
-[Bartın Üniversitesi] yazılım ve teknoloji alanında kendini geliştiren bir [öğrenci]. Karmaşık problemleri sade, işlevsel ve sürdürülebilir çözümlere dönüştürmeyi seviyorum.
+[Bartın Üniversitesi] yazılım ve teknoloji alanında kendini geliştiren bir öğrenciyim. Karmaşık problemleri sade, işlevsel ve sürdürülebilir çözümlere dönüştürmeyi seviyorum.
 
-- 🔭 Şu sıralar **[Python]** üzerinde çalışıyorum.
-- 🌱 Şu an **[yeni öğrendiğin dil, framework veya konu]** üzerine yoğunlaşıyorum.
-- 💡 İlgi alanlarım: **[ yapay zeka,veri tabanı ]**.
-- 📫 Bana ulaşmak için: **[talhatmaca025@gmail.com]** 
+- 🔭 Şu sıralar **Python** üzerinde çalışıyorum.
+- 🌱 Şu an **yeni öğrendiğin dil, framework veya konu** üzerine yoğunlaşıyorum.
+- 💡 İlgi alanlarım: ** yapay zeka,veri tabanı **.
+- 📫 Bana ulaşmak için: **talhatmaca025@gmail.com** 
 ---
 
 ### 🛠️ Kullandığım Teknolojiler ve Araçlar
-- **Programlama Dilleri:** [Python,SQL]
+- **Programlama Dilleri:** Python,SQL
 - **Araçlar ve Platformlar:** GitHub, VS Code
 
 <!--
